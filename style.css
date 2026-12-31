@@ -1,0 +1,18 @@
+body {
+    background: linear-gradient(135deg, #43daeb, #ce60e1);
+    font-family: 'Roboto Slab', serif;
+}
+.about {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    margin-top: 50px;
+}
+h3, b { color: #ffea07; }
+h1 { font-weight: 700; margin: 20px 0; }
+.btn {
+    border-width: 2px;
+    font-weight: 600;
+    padding: 10px 30px;
+    transition: all 0.3s;
+}
+.btn:hover { transform: scale(1.05); }
